@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · HoYo Notes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="./">HoYo Notes</a><a href="privacy.html">Privacy policy</a></nav>
+
+<h1>Privacy policy</h1>
+<p class="muted">Last updated: December 10, 2026</p>
+
+<p class="lead">HoYo Notes is a desktop app for Windows. It has no server of its own: what it knows about you stays on your PC, except what you choose to sync to your own Google Drive.</p>
+
+<h2>What stays on your PC</h2>
+<ul>
+  <li><strong>Your HoYoLAB sign-in.</strong> To show your game notes and do daily check-ins, the app signs in to HoYoLAB with your account. Its sign-in data is encrypted with Windows (DPAPI, for your Windows user only) and is only ever sent to HoYoverse's own servers. It is never synced.</li>
+  <li><strong>Your progress and settings:</strong> ticks, counters, dashboards, plans and settings, kept in the app's data folder on your PC.</li>
+  <li><strong>Caches:</strong> game data and pictures downloaded from public sources, to load faster.</li>
+  <li><strong>Twitch (optional).</strong> If you sign in to Twitch to follow drops, its token is encrypted the same way and only sent to Twitch.</li>
+</ul>
+
+<h2>Public sources</h2>
+<p>The app reads public game information from sites such as HoYoLAB and HoYoWiki, stardb.gg, Project Amber (gi.yatta.moe), the Fandom wikis and guide sites. These requests don't include your accounts or your progress.</p>
+
+<h2>Google Drive (cloud sync, optional)</h2>
+<p>If you turn on cloud sync and sign in with Google, the app asks for:</p>
+<ul>
+  <li><code>drive.appdata</code>: to see, create and change its own files in a hidden app folder of your Google Drive. It can't see or change any other file in your Drive.</li>
+  <li><code>openid</code> and <code>email</code>: to show which Google account is signed in.</li>
+</ul>
+<p>The app stores in that folder copies of the progress, plans and settings you chose to sync, so your PCs signed in to the same Google account share them. Google's sign-in token is encrypted on your PC with Windows (DPAPI). Nothing is sent anywhere else: the data goes only between your PC and your Google Drive.</p>
+<p>HoYo Notes' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The data is used only to provide cloud sync to you, is not shared with or sold to anyone, is not used for advertising, and is not read by people.</p>
+
+<h2>Removing your data</h2>
+<ul>
+  <li><strong>Sign out</strong> in Settings → System → Cloud sync: the app forgets the Google sign-in and asks Google to revoke its access.</li>
+  <li><strong>Delete the synced copy</strong> in Google Drive on the web: Settings → Manage apps → HoYo Notes → Options → Delete hidden app data.</li>
+  <li><strong>Delete everything on your PC</strong> by uninstalling the app, or deleting its data folder.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app isn't directed at children under 13 and doesn't knowingly collect their information.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version is posted here with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="https://github.com/Sloweneuh/hoyonotes-site/issues">open an issue</a>.</p>
+
+<footer class="muted">HoYo Notes is a fan-made app. It isn't affiliated with, endorsed or sponsored by HoYoverse.</footer>
+</body>
+</html>
